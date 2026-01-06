@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+
+# Database
+teams.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
